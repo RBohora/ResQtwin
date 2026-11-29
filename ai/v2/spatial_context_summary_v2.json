@@ -1,0 +1,35 @@
+{
+  "method": "Categorical spatial-context enrichment of Model 1",
+  "interpretation": "Original U-Net detections preserved; contextual overlaps do not establish flood truth.",
+  "threshold": 0.8,
+  "counts": {
+    "valid_unet_pixels": 4165772,
+    "original_unet_flood_pixels": 308654,
+    "original_unet_nonflood_pixels": 3857118,
+    "context_classes": {
+      "0": 3857118,
+      "1": 158306,
+      "2": 127596,
+      "3": 22752,
+      "4": 0
+    },
+    "nodata_pixels": 4922479,
+    "candidate_context_coverage": 127596,
+    "permanent_context_coverage": 32017,
+    "both_context_coverage": 0,
+    "flood_pixels_preserved": 308654
+  },
+  "limitations": [
+    "Contextual layers are not independent ground truth.",
+    "JRC permanent water is historical context, not proof against flooding.",
+    "Candidate inundation is supporting context, not ground truth.",
+    "No independent quantitative accuracy validation is performed.",
+    "Original U-Net probability and mask are not modified.",
+    "Model 2 is not integrated."
+  ],
+  "outputs": {
+    "mask": "data\\processed\\chennai\\spatial_refinement\\spatial_context_mask_v2.tif",
+    "summary": "data\\processed\\chennai\\spatial_refinement\\spatial_context_summary_v2.json",
+    "legend": "data\\processed\\chennai\\spatial_refinement\\spatial_context_legend_v2.json"
+  }
+}

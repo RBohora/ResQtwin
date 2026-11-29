@@ -1,0 +1,60 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ai_venv/
+geo_venv/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local data, model weights, and generated outputs
+**/data/
+!frontend/public/data/
+frontend/public/data/*
+!frontend/public/data/facilities_validated.geojson
+*.tif
+*.tiff
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.parquet
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.local
+
+# Local reports, backups, and handoff copies
+PROJECT_SUMMARY.txt
+project_bundle.txt
+test_results.log
+INTEGRATION_REVIEW/
+INTEKHAB_AI_STAGING/
+backups/

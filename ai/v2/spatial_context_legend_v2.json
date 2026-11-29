@@ -1,0 +1,8 @@
+{
+  "0": "U-Net non-flood",
+  "1": "U-Net flood; neither contextual layer has valid coverage",
+  "2": "U-Net flood overlapping candidate-inundation layer",
+  "3": "U-Net flood overlapping JRC permanent-water layer",
+  "4": "U-Net flood overlapping both contextual layers",
+  "255": "NoData outside valid U-Net analysis domain"
+}
